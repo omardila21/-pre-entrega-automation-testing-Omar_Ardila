@@ -1,10 +1,16 @@
 from selenium.webdriver.common.by import By
 
 class CartPage:
-    CART_ITEM = (By.CLASS_NAME, "cart_item")
 
     def __init__(self, driver):
         self.driver = driver
 
+    def get_items_count(self):
+        items = self.driver.find_elements(By.CLASS_NAME, "cart_item")
+        return len(items)
+
+    def checkout(self):
+        self.driver.find_element(By.ID, "checkout").click()
+
     def get_cart_items_count(self):
-        return len(self.driver.find_elements(*self.CART_ITEM))
+        return self.get_items_count()

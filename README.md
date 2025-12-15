@@ -1,17 +1,21 @@
-# Proyecto de Automatización QA - SauceDemo
+        # Proyecto: Automatización QA — Web + API + Reporting + CI
 
-## Propósito del proyecto
-Automatización de pruebas funcionales para la página [SauceDemo](https://www.saucedemo.com/) utilizando Selenium WebDriver y Pytest.  
-Se realizan pruebas de login, navegación en la página de inventario y funcionalidad de carrito de compras.
+        Contenido: pruebas web sobre saucedemo, tests API (ReqRes), reportes HTML, screenshots en fallos, POM y parametrización con CSV/JSON.
 
-## Tecnologías utilizadas
-- Python 3.10
-- Selenium WebDriver
-- Pytest
-- Pytest-HTML (para reportes)
-- Google Chrome (ChromeDriver)
+        ## Ejecutar localmente
 
-## Instrucciones de instalación de dependencias
-1. Crear un entorno virtual (opcional pero recomendado):
-   ```bash
-   python -m venv venv
+        1. Crear virtualenv e instalar dependencias:
+
+```
+python -m venv venv
+source venv/bin/activate  # o venv\Scripts\activate en Windows
+pip install -r requirements.txt
+```
+
+2. Ejecutar tests:
+
+```
+pytest
+```
+
+3. Reporte HTML en `reports/report.html` y screenshots en `reports/screenshots/`.
